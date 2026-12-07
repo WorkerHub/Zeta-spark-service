@@ -1,4 +1,4 @@
-FROM apache/spark:3.5.3
+FROM apache/spark:3.5.10
 
 COPY service.py /opt/spark-app/service.py
 
